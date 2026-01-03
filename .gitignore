@@ -2,7 +2,9 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+.vscode
+vectorstore
+vector_store
 # C extensions
 *.so
 
